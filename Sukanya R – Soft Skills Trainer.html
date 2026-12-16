@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sukanya R – Soft Skills Trainer</title>
+<meta name="claude:search" content="Portfolio page for Sukanya R, a soft skills and corporate trainer with 12 years in learning and development. Visitors read about her corporate and college training work, then pick workshop topics to build a session plan and email her. Styled like a training room whiteboard with sticky notes and marker handwriting.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f6f7f2;--surface:#ffffff;--ink:#14213d;--muted:#4b5670;--line:#d9dccf;
+  --blue:#1f4fd8;--teal:#0b8f8f;--coral:#e8573f;--sticky:#ffd84d;--mint:#a8e6cf;--sky:#a9d4ff;--pink:#ffb8c6;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12161f;--surface:#1b2130;--ink:#eef1f8;--muted:#a9b2c7;--line:#2c3448;--blue:#7ea2ff;--teal:#4fd1c5;--coral:#ff8a73;}}
+:root[data-theme="dark"]{--bg:#12161f;--surface:#1b2130;--ink:#eef1f8;--muted:#a9b2c7;--line:#2c3448;--blue:#7ea2ff;--teal:#4fd1c5;--coral:#ff8a73;}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;background-attachment:fixed}
+body::after{content:"";position:fixed;inset:0;background:var(--bg);opacity:.82;z-index:-1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.hand{font-family:"Caveat","Segoe Print",cursive;font-weight:600}
+
+nav{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:2px solid var(--ink)}
+nav .wrap{display:flex;gap:6px;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+nav b{font-weight:800}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;padding:4px 10px;border-radius:999px;font-size:.95rem}
+nav a:hover{background:var(--sticky);color:#14213d}
+
+.hero{padding:64px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);line-height:.95;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+.mark{position:relative;display:inline-block}
+.mark svg{position:absolute;left:-2%;bottom:-14px;width:104%;height:18px;overflow:visible}
+.mark path{stroke:var(--coral);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.1s .3s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.lead{font-size:1.2rem;max-width:34ch;color:var(--muted);margin:26px 0}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border:2px solid var(--ink);border-radius:10px;font-weight:600;text-decoration:none;background:var(--surface);box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.primary{background:var(--blue);color:#fff;border-color:var(--ink)}
+:root:not([data-theme="light"]) .btn.primary{color:#0b1020}
+
+.board{background:var(--surface);border:3px solid var(--ink);border-radius:14px;padding:22px 20px 26px;box-shadow:8px 8px 0 var(--ink);position:relative}
+.board h2{margin:0 0 4px;font-size:1.9rem;color:var(--blue)}
+.board p{margin:0 0 16px;color:var(--muted);font-size:.95rem}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.note{padding:16px 14px;color:#14213d;font-size:1.5rem;line-height:1.1;min-height:92px;box-shadow:3px 4px 0 rgba(20,33,61,.25)}
+.note:nth-child(1){background:var(--sticky);transform:rotate(-2.5deg)}
+.note:nth-child(2){background:var(--mint);transform:rotate(2deg)}
+.note:nth-child(3){background:var(--sky);transform:rotate(1.5deg)}
+.note:nth-child(4){background:var(--pink);transform:rotate(-1.5deg)}
+
+section{padding:56px 0}
+h2.title{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:56ch;margin:0 0 28px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--ink);border-radius:12px;background:var(--surface);overflow:hidden}
+.facts div{padding:18px;border-right:2px solid var(--ink)}
+.facts div:last-child{border-right:0}
+.facts strong{display:block;font-size:2rem;line-height:1;font-weight:800}
+.facts span{color:var(--muted);font-size:.9rem}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.panel{background:var(--surface);border:2px solid var(--ink);border-radius:12px;padding:24px}
+.panel h3{margin:0 0 6px;font-size:1.4rem}
+.panel p{margin:0 0 14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{padding:5px 12px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);font-size:.95rem}
+.tags.tag li{border-radius:4px 14px 14px 4px;padding-left:14px;position:relative}
+.tags.tag li::before{content:"";position:absolute;left:5px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:var(--coral)}
+
+.builder{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font:inherit;cursor:pointer;padding:9px 16px;border:2px solid var(--ink);border-radius:999px;background:var(--surface);color:var(--ink);transition:background .12s}
+.chip:hover{background:var(--bg)}
+.chip[aria-pressed="true"]{background:var(--sticky);color:#14213d;font-weight:600;box-shadow:inset 0 0 0 2px #14213d}
+.plan{background:var(--surface);border:3px solid var(--ink);border-radius:12px;padding:20px;box-shadow:6px 6px 0 var(--ink)}
+.plan h3{margin:0 0 8px;font-size:1.7rem;color:var(--coral)}
+.plan ol{margin:0 0 16px;padding-left:22px;min-height:48px}
+.plan li{margin:4px 0}
+.empty{color:var(--muted);list-style:none;margin-left:-22px}
+.hours{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+
+.timeline{border-left:3px solid var(--ink);margin:0;padding:0 0 0 22px;list-style:none}
+.timeline li{position:relative;margin-bottom:18px}
+.timeline li::before{content:"";position:absolute;left:-31px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--coral);border:3px solid var(--bg)}
+.timeline b{display:block}
+.timeline span{color:var(--muted)}
+
+.contact{background:var(--ink);color:var(--bg);border-radius:16px;padding:40px;text-align:left}
+.contact h2{margin:0 0 6px;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.05;color:var(--sticky)}
+:root:not([data-theme="light"]) .contact{background:var(--surface);color:var(--ink);border:2px solid var(--ink)}
+.contact p{margin:0 0 22px;max-width:48ch;opacity:.85}
+.contact .btn{color:#14213d;background:var(--sticky);border-color:#14213d;box-shadow:4px 4px 0 var(--coral)}
+.contact .btn:hover{box-shadow:2px 2px 0 var(--coral)}
+footer{padding:26px 0 40px;color:var(--muted);font-size:.9rem}
+
+@media (max-width:820px){
+  .hero .wrap,.grid2,.builder{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(2){border-right:0}
+  .facts div:nth-child(-n+2){border-bottom:2px solid var(--ink)}
+  .contact{padding:28px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}.mark path{animation:none;stroke-dashoffset:0}.btn,.chip{transition:none}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Sections">
+  <div class="wrap">
+    <b>Sukanya R</b>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#corporate">Corporate</a></li>
+      <li><a href="#colleges">Colleges</a></li>
+      <li><a href="#plan">Plan a session</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="hand" style="font-size:1.7rem;margin:0;color:var(--teal)">Today’s session:</p>
+      <h1>Sukanya <span class="mark">R<svg viewBox="0 0 100 18" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12 C 25 2, 45 16, 70 6 S 95 10, 98 5"/></svg></span></h1>
+      <p style="font-size:1.5rem;font-weight:600;margin:0">Soft skills trainer</p>
+      <p class="lead">12 years helping teams and students communicate clearly, lead with confidence and work well together.</p>
+      <div class="btns">
+        <a class="btn primary" href="#plan">Plan a session</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <aside class="board" aria-label="Core training areas">
+      <h2 class="hand">What we’ll work on</h2>
+      <p>Core areas from her workshops</p>
+      <div class="notes hand">
+        <div class="note">Leadership skills</div>
+        <div class="note">Self-discipline</div>
+        <div class="note">Communication skills</div>
+        <div class="note">Team building</div>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<main>
+<section id="about" style="padding-top:20px">
+  <div class="wrap">
+    <div class="facts">
+      <div><strong>12</strong><span>years in learning and development</span></div>
+      <div><strong>8,000+</strong><span>students trained in colleges</span></div>
+      <div><strong>4</strong><span>years as senior trainer at HSBC</span></div>
+      <div><strong>6</strong><span>manufacturing companies trained</span></div>
+    </div>
+    <div class="grid2" style="margin-top:36px">
+      <div>
+        <h2 class="title">Training that people actually use</h2>
+        <p class="sub" style="margin-bottom:0">Sukanya builds each session around the people in the room. She writes content for the participants’ real needs and uses games and exercises as training tools, so skills are practised, not just explained. She also builds participants’ confidence along the way.</p>
+      </div>
+      <div class="panel">
+        <h3>How she trains</h3>
+        <ul class="tags tag">
+          <li>Games and exercises</li>
+          <li>Needs-based content</li>
+          <li>Presentation skills</li>
+          <li>Confidence building</li>
+          <li>Induction training</li>
+          <li>Banking product training</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="corporate">
+  <div class="wrap">
+    <h2 class="title">Corporate training</h2>
+    <p class="sub">Senior trainer for four years at HSBC operations, delivering soft skills and induction training plus technical training on banking products and operations. She has also trained and co-trained employees at manufacturing companies.</p>
+    <div class="grid2">
+      <div class="panel">
+        <h3>At HSBC</h3>
+        <p>Soft skills on teamwork, leadership, communication, self-discipline and aligning to organisation goals.</p>
+        <ul class="tags">
+          <li>Teamwork</li><li>Leadership</li><li>Communication</li><li>Self-discipline</li><li>Organisation goals</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Companies trained</h3>
+        <p>Sessions on leadership, self-discipline and communication for:</p>
+        <ul class="tags">
+          <li>Titan Industries, Hosur</li>
+          <li>LMW, Coimbatore</li>
+          <li>Malabar Gold and Diamonds, Kozhikode</li>
+          <li>Bull Machines, Coimbatore</li>
+          <li>Lucas TVS, Chennai and Pondicherry</li>
+          <li>Amway Manufacturing, Madurai</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="colleges">
+  <div class="wrap">
+    <h2 class="title">Making students campus-ready</h2>
+    <p class="sub">She has coordinated many trainings for final-year engineering students, bringing in experienced trainers from top IT and manufacturing companies.</p>
+    <div class="grid2">
+      <div class="panel">
+        <h3>What students learn</h3>
+        <ul class="tags">
+          <li>Resume building</li><li>Communication</li><li>Team building</li><li>Group discussion</li>
+          <li>Professional etiquette</li><li>Leadership</li><li>Interpersonal skills</li><li>Interview skills</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Colleges</h3>
+        <ul class="timeline" style="margin-top:14px">
+          <li><b>Chennai</b><span>SRM Valliammai · Sakthi Mariamman</span></li>
+          <li><b>Pondicherry</b><span>Manakula Vinayagar · Christ · Mylam</span></li>
+          <li><b>Mamandur</b><span>Andal Alagar Engineering College</span></li>
+          <li><b>Visakhapatnam</b><span>Raghu Engineering College and Raghu Institute of Technology</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="wrap">
+    <h2 class="title">Plan your session</h2>
+    <p class="sub">Pick the topics your team or students need. Your list becomes the start of an email to Sukanya.</p>
+    <div class="builder">
+      <div class="chips" id="chips" role="group" aria-label="Workshop topics"></div>
+      <div class="plan" aria-live="polite">
+        <h3 class="hand">Your session plan</h3>
+        <ol id="list"><li class="empty">No topics picked yet.</li></ol>
+        <p class="hours" id="count"></p>
+        <a class="btn primary" id="send" href="mailto:sweetsukan@gmail.com">Email this plan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap grid2">
+    <div class="panel">
+      <h3>Education</h3>
+      <ul class="timeline" style="margin-top:14px">
+        <li><b>M.E. Computer Science</b></li>
+        <li><b>B.Tech Information Technology</b></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Strengths</h3>
+      <ul class="tags">
+        <li>Interpersonal skills</li><li>Self-motivation</li><li>Team building</li><li>Presentation skills</li><li>Content development</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:20px">
+  <div class="wrap">
+    <div class="contact">
+      <h2 class="hand" style="font-size:clamp(2.4rem,6vw,3.6rem)">Let’s plan your next session</h2>
+      <p>Tell her who you’re training and what they need to get better at. She’ll build the content around it.</p>
+      <div class="btns">
+        <a class="btn" href="mailto:sweetsukan@gmail.com">sweetsukan@gmail.com</a>
+        <a class="btn" href="tel:+917824818031">+91 78248 18031</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Sukanya R · Soft skills trainer</div></footer>
+
+<script>
+(function(){
+  var topics=["Communication skills","Leadership skills","Team building","Self-discipline","Interpersonal skills","Self-motivation","Presentation skills","Professional etiquette","Interview skills","Resume building","Group discussion","Induction training"];
+  var picked=[];
+  var chips=document.getElementById("chips"),list=document.getElementById("list"),count=document.getElementById("count"),send=document.getElementById("send");
+  topics.forEach(function(t){
+    var b=document.createElement("button");
+    b.type="button";b.className="chip";b.textContent=t;b.setAttribute("aria-pressed","false");
+    b.addEventListener("click",function(){
+      var i=picked.indexOf(t);
+      if(i>-1){picked.splice(i,1);}else{picked.push(t);}
+      b.setAttribute("aria-pressed",i>-1?"false":"true");
+      render();
+    });
+    chips.appendChild(b);
+  });
+  function render(){
+    list.innerHTML="";
+    if(!picked.length){
+      var e=document.createElement("li");e.className="empty";e.textContent="No topics picked yet.";list.appendChild(e);
+      count.textContent="";
+      send.href="mailto:sweetsukan@gmail.com";
+      return;
+    }
+    picked.forEach(function(t){var li=document.createElement("li");li.textContent=t;list.appendChild(li);});
+    count.textContent=picked.length+(picked.length===1?" topic":" topics")+" selected";
+    var body="Hello Sukanya,\n\nI’d like to plan a training session covering:\n"+picked.map(function(t){return "- "+t;}).join("\n")+"\n\nAudience:\nPreferred dates:\n";
+    send.href="mailto:sweetsukan@gmail.com?subject="+encodeURIComponent("Training session enquiry")+"&body="+encodeURIComponent(body);
+  }
+})();
+</script>
+</body>
+</html>
